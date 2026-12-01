@@ -1,6 +1,5 @@
 # 👋 𝙷𝚒, 𝙸'𝚖 𝙿𝚑𝚒𝚕
 
-[![Wakatime](https://wakatime.com/badge/user/23e7cc54-6314-41ec-a64a-d4ff42a5c518.svg?style=for-the-badge)](https://wakatime.com/@23e7cc54-6314-41ec-a64a-d4ff42a5c518)
 [![Github-sponsors](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#EA4AAA)](https://github.com/sponsors/philprime)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/philipniedertscheider/)
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/philprimes?style=for-the-badge&logo=x)](https://x.com/philprimes)
